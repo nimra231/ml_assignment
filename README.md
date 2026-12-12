@@ -3,7 +3,7 @@
 Titanic survival prediction using Decision Tree, Naive Bayes, SVM and Bagging (Machine Learning assignment).
 
 Files:
-- ML_ASSIGNMENT.ipynb : notebook with code, graphs and explanation
+-ml-assignment.ipynb : notebook with code, graphs and explanation
 - train.csv : dataset (downloaded from kaggle)
 - report.docx : short report
 
